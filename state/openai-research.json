@@ -1340,6 +1340,12 @@
       "title": "Perplexity and Intelligence",
       "description": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
       "date": "2026-11-22T00:00:00+00:00"
+    },
+    {
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "title": "The demand for frontier intelligence",
+      "description": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "date": "2026-12-02T20:00:00+00:00"
     }
   ]
 }
