@@ -1358,6 +1358,12 @@
       "title": "Dynamic Weird Machine Programming",
       "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "date": "2026-12-15T18:00:00+00:00"
+    },
+    {
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "description": "<p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p>",
+      "date": "2026-12-18T11:30:00+00:00"
     }
   ]
 }
